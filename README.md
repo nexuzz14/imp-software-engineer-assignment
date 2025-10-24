@@ -80,28 +80,6 @@ App runs at [http://localhost:3000](http://localhost:3000)
 
 ---
 
-### Frontend UI Screenshots
-
-#### Home Page
-![Home](screenshots/home.png)
-
-#### Sign Up
-![Sign Up](screenshots/signup.png)
-
-#### Sign In
-![Sign In](screenshots/signin.png)
-
-#### Create Post
-![Create Post](screenshots/create_post.png)
-
-#### Post Detail
-![Post Detail](screenshots/post_detail.png)
-
-#### Edit Post
-![Edit Post](screenshots/edit_post.png)
-
----
-
 ### State Management
 
 **Zustand Auth Store**
